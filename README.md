@@ -110,15 +110,11 @@ Parul University, Vadodara | 2022 – 2026
 + Case-study driven mindset (Airbnb, Uber) with strategic thinking
 + Ability to translate data insights into product decisions
 
-<div align="center">
-🚀 Open to Internships & Entry-Level Roles
+## 📫 Let’s Connect
 
-AI Product Management | Data Analyst | Product Analyst
+🚀 **Open to Internships & Entry-Level Roles**
 
-<br>
+**AI Product Management | Data Analyst | Product Analyst**
 
-📧 vinitoza1702@gmail.com
-
-🔗 https://www.linkedin.com/in/vinitkumar-prajapati/
-
-</div> ```
+📧 Email: vinitoza1702@gmail.com  
+🔗 LinkedIn: https://www.linkedin.com/in/vinitkumar-prajapati/
