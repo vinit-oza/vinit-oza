@@ -104,11 +104,14 @@ Parul University, Vadodara | 2022 – 2026
 
 ## 🧩 What Sets Me Apart
 
-```diff
+
 + Strong blend of technical (AI/ML + analytics) and product thinking
 + Hands-on experience with real-world data pipelines and dashboards
 + Case-study driven mindset (Airbnb, Uber) with strategic thinking
 + Ability to translate data insights into product decisions
+
+
+---
 
 ## 📫 Let’s Connect
 
