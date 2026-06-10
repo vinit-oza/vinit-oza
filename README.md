@@ -92,16 +92,69 @@
 
 ---
 
-## 📊 GitHub Stats
+## 🎯 Skills Proficiency
+
+> Based on hands-on project, internship & certification experience
+
+| Skill | Proficiency | Level |
+|---|---|---|
+| Business Analysis (BRD/FRD/SRS/User Stories) | `████████████████████` 95% | ⭐ Expert |
+| Stakeholder Management & Client Communication | `████████████████████` 90% | ⭐ Expert |
+| Agile / Scrum / Sprint Planning | `██████████████████░░` 88% | 🔥 Advanced |
+| Product Roadmap & Backlog Prioritization | `██████████████████░░` 85% | 🔥 Advanced |
+| SQL & Python (Pandas) | `████████████████░░░░` 80% | 🔥 Advanced |
+| Power BI & Tableau | `███████████████░░░░░` 75% | 💪 Proficient |
+| AI/ML Concepts (RAG, LLMs, Computer Vision) | `███████████████░░░░░` 75% | 💪 Proficient |
+| Data Analytics & BI Reporting | `██████████████░░░░░░` 70% | 💪 Proficient |
+| MLOps & Model Evaluation (mAP, F1, RAGAS) | `████████████░░░░░░░░` 65% | 📈 Growing |
+| Product Analytics (Mixpanel, Amplitude) | `████████████░░░░░░░░` 60% | 📈 Growing |
+
+---
+
+## 🐍 Contribution Activity
 
 <div align="center">
 
-![Vinit's GitHub Stats](https://github-readme-stats.vercel.app/api?username=vinit-oza&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vinit-oza&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=vinit-oza&theme=tokyonight&hide_border=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vinit-oza/vinit-oza/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vinit-oza/vinit-oza/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/vinit-oza/vinit-oza/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
+
+> ⚙️ **Setup:** Create `.github/workflows/snake.yml` in your profile repo — see [Platane/snk](https://github.com/Platane/snk) for the workflow config.
+
+---
+
+## 🗓️ What I'm Currently Working On
+
+```text
+🏙️  Smart City CV Pipeline     ████████████░░░░   Coordinating LiDAR + YOLOv8 annotation & model training
+📦  ShopSphere BA Suite        ████████████████   7 artefacts complete · Wireframes & Jira sprint plan done
+🧠  RAG Knowledge Assistant    ██████████░░░░░░   Deployed · Evaluating RAGAS metrics & edge case coverage
+📚  Microsoft AI PM Cert       ████████████████   Completed 2026 · Applying to BA / APM / PM roles
+🌐  Portfolio Website          ██████████████░░   Live · Adding new case study write-ups
+```
+
+| 🔭 Currently | Building AI data products & BA documentation at **Pixel Annotation** |
+|---|---|
+| 🌱 Learning | Advanced **Product Analytics** — Mixpanel, Amplitude, retention modelling |
+| 👯 Open to | **BA · AI PM · Project Manager** opportunities |
+| 💬 Ask me about | RAG systems, BRD/FRD/SRS writing, Agile delivery, Computer Vision pipelines |
+| ⚡ Fun fact | I've written 25+ pages of FRD for an e-commerce app I built entirely on paper first |
+
+---
+
+## ⏱️ Wakatime Coding Activity
+
+<div align="center">
+
+[![Wakatime Stats](https://github-readme-stats.vercel.app/api/wakatime?username=vinit_oza&theme=tokyonight&hide_border=true&layout=compact)](https://wakatime.com/@vinit_oza)
+
+</div>
+
+> ⚙️ **Setup:** Sign up at [wakatime.com](https://wakatime.com), install the IDE plugin, then add the [waka-readme-stats](https://github.com/anmol098/waka-readme-stats) GitHub Action to auto-update this card weekly.
 
 ---
 
