@@ -19,7 +19,7 @@
 ## 🚀 About Me
 
 - 🎓 **B.Tech CSE (Big Data Analytics)** — Parul University, Vadodara (2022–2026)
-- 💼 **Associate Project Consultant — AI & Data Prjects** at Pixel Annotation
+- 💼 **Associate Project Consultant — AI & Data Projects** at Pixel Annotation
 - 🤝 Client-facing experience in **requirements gathering, BRD/FRD/SRS authorship, and annotation team management** for AI/ML projects
 - 🏙️ Currently coordinating a **Smart City Computer Vision pipeline** — LiDAR point clouds, CVAT annotation, YOLOv8 training, and mAP/F1 evaluation
 - 📜 Certified by **Microsoft, Google & IBM** in AI Product Management, Agile, and Data Analytics
