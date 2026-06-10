@@ -122,7 +122,7 @@
 
 </div>
 
-> ⚙️ **Setup:** Create `.github/workflows/snake.yml` in your profile repo — see [Platane/snk](https://github.com/Platane/snk) for the workflow config.
+
 
 ---
 
