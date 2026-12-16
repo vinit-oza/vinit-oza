@@ -1,16 +1,21 @@
 <div align="center">
 
-# Hi, I'm Vinitkumar Prajapati 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Vinitkumar%20Prajapati&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Associate%20AI%20Product%20Manager&descAlignY=58&descSize=18" width="100%" alt="Vinitkumar Prajapati, Associate AI Product Manager"/>
 
-### Associate AI Product Manager · AI/ML Product & Data Quality · Cross-Functional Delivery
+<a href="https://vinit-oza.github.io/Portfolio/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=2C9CDB&center=true&vCenter=true&width=620&lines=0%E2%86%921+AI+products%2C+from+problem+to+release;PRDs%2C+user+stories+and+acceptance+criteria;Agile+delivery+with+cross-functional+teams;Training+data+quality+for+AI%2FML+models" alt="Typing intro: 0 to 1 AI products, PRDs, Agile delivery, training data quality"/></a>
 
-*I turn business problems into build-ready AI products: clear requirements, quality data and teams that ship on time.*
+# Hi, I'm Vinit 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinitkumar-prajapati/)
+### Associate AI Product Manager · 0→1 AI Products · PRDs & Agile Delivery
+
+*I take AI products from a fuzzy problem to a shipped release: clear requirements, quality data and teams that deliver on time.*
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vinit-oza.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinitkumar-prajapati/)
+[![Resume](https://img.shields.io/badge/Resume-PDF-2E7D32?style=for-the-badge&logo=readthedocs&logoColor=white)](https://vinit-oza.github.io/Portfolio/Vinitkumar_Prajapati_Associate_Product_Manager_Resume.pdf)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinitoza1702@gmail.com)
 
-📍 Ahmedabad, India
+📍 Ahmedabad, India · Open to India, Dubai and the Gulf, Germany, and remote
 
 </div>
 
@@ -18,12 +23,18 @@
 
 ## 🚀 About Me
 
-- 🧭 **Entry-level AI Product Manager** with hands-on experience writing BRDs, PRDs, user stories and acceptance criteria, and delivering AI/ML data projects end to end
-- 🏢 **Founder & CEO, Vipro Annotation**: a managed annotation studio for AI and robotics teams
+- 🧭 **Associate product manager** with hands-on 0-to-1 AI product experience: I built and released an LLM-powered ad creative scoring app and an Android + Windows companion app
+- 🛠️ Every project and case study here I built **from scratch, 0 to 1**: the problem, the PRD and a released app. *Problem first. PRD second. Ship it, then measure it.*
+- 🏢 **Founder, Vipro Annotation**: an AI data and LLM integration studio ([viproannotation.com](https://viproannotation.com))
 - 👥 Led a **13-member cross-functional team** across 19 website projects at Social Sherpa
-- 🎯 **Project Lead on 3 AI/ML annotation projects** at Pixel Annotation, with zero missed deadlines
-- 🤖 Works with **LLM APIs (GPT, Gemini, Claude)**, prompt engineering, RAG, SQL and Python
-- 🎓 **B.Tech CSE (Big Data Analytics)**, Parul University, Vadodara (2022–2026)
+- 🎯 Delivered **3 AI/ML computer vision projects** with zero missed deadlines at Pixel Annotation
+- 🎓 **B.Tech CSE (Big Data Analytics)**, Parul University PIET, Vadodara (2022–2026)
+
+**What I'm looking for:** Associate AI PM and APM roles first, and I'm ready for **project manager, project coordinator and business analyst** roles too.
+
+| 10+ | 13 | 50,000+ | 3 |
+|:---:|:---:|:---:|:---:|
+| Client projects at Vipro Annotation | People led across 19 projects at Social Sherpa | Training data points managed at 98%+ accuracy | Computer vision projects, zero missed deadlines |
 
 ---
 
@@ -31,37 +42,38 @@
 
 | Role | Company | Period |
 |---|---|---|
-| **Founder & CEO** (Gen AI Engineer & PM) | Vipro Annotation | Mar 2025 – Present |
-| **Project Manager & Client Communicator** | Social Sherpa | Jul 2026 – Oct 2026 |
-| **Associate Project Consultant & Primary Client Liaison** | Pixel Annotation | Jan 2026 – Jun 2026 |
+| **Project Manager** | Social Sherpa | Jul 2026 – Oct 2026 |
+| **Project Consultant & Data Annotator** | Pixel Annotation | Jan 2026 – Jun 2026 |
 | **Data Analyst Intern** | Codec Technologies India | Oct 2025 – Dec 2025 |
+| **Founder** | [Vipro Annotation](https://viproannotation.com) | Mar 2025 – Dec 2025 |
 
 <details>
-<summary><b>🏢 Vipro Annotation · Founder & CEO</b></summary>
+<summary><b>🌐 Social Sherpa · Project Manager</b></summary>
 
-- Led a 5-person cross-functional team that shipped **10+ client projects** across web development, LLM integration and workflow automation
-- Integrated **3 LLM APIs (GPT-4, Gemini, Claude API)** and built AI agent orchestration for client workflows, cutting prototype-to-delivery cycles by **~40%**
-- Owned technical product definition per project: API contracts, data model reviews, feasibility checks and engineering task breakdowns
-- Delivers annotation across **6 data types** (image, video, text, audio, egocentric video, LiDAR/3D point cloud) and 6 industries in CVAT and Roboflow
-- Built a **4-step, pilot-first delivery model** with NDA-first data handling; published 3 case studies (factory annotation, 3D face scanning, CityScope AI urban perception)
+- Led a **13-member cross-functional team** (5 UI/UX designers, 6 developers, 2 QA) on 19 websites, delivering 13 on schedule
+- Wrote PRDs, user stories and acceptance criteria for each build, giving the team clear, build-ready requirements
+- Primary client liaison: ran requirement-gathering meetings and status updates, turning feedback into a prioritized backlog
+- Planned sprints, assigned and tracked tasks, and ran quality and acceptance checks (UAT) before every client handoff
 
 </details>
 
 <details>
-<summary><b>🌐 Social Sherpa · Project Manager & Client Communicator</b></summary>
+<summary><b>🏙️ Pixel Annotation · Project Consultant & Data Annotator</b></summary>
 
-- Led a **13-member team** (5 UI/UX designers, 2 QA, 6 developers) across 19 website projects, delivering 13 on schedule
-- Wrote PRDs, user stories and acceptance criteria that gave design, dev and QA build-ready requirements
-- Primary client liaison: ran requirement-gathering meetings and turned feedback into prioritised tasks
+- Led **3 AI/ML computer vision projects**, incl. an AI Smart City pipeline, with a 6-member team; zero missed deadlines
+- Managed training data quality for **50,000+ data points at 98%+ accuracy**, improving precision, recall and F1-score
+- Resolved **200+ edge cases** in sprint reviews with labelers and ML engineers; acceptance criteria cut ambiguity about 30%
+- Turned client needs into documentation and user stories; optimized CVAT and Roboflow workflows, cutting rework about 25%
 
 </details>
 
 <details>
-<summary><b>🏙️ Pixel Annotation · Associate Project Consultant</b></summary>
+<summary><b>🏢 Vipro Annotation · Founder</b></summary>
 
-- Led **3 AI/ML annotation projects** as Project Lead, kickoff to QA sign-off, with zero missed deadlines; supervised a 6-member team on an AI Smart City computer vision pipeline
-- Managed training data quality for **50,000+ data points at 98%+ accuracy**, improving precision, recall and F1-score KPIs
-- Resolved **200+ edge-case annotation issues** with ML engineers; acceptance criteria reduced data ambiguity by **~30%** and rework cycles by **~25%**
+- Founded an annotation studio for AI and robotics teams; led a 5-person team on **10+ LLM, automation and web projects**
+- Integrated **3 LLM APIs (GPT-4, Gemini, Claude)**, built AI agents and web apps with Cursor, cutting delivery time about 40%
+- Owned product definition and client communication: API contracts, feasibility checks, task breakdowns, post-launch QA
+- Built a pilot-first, NDA-first delivery model for **6 data types**, incl. egocentric video and LiDAR/3D; published 3 case studies
 
 </details>
 
@@ -107,14 +119,31 @@
 
 ## ⭐ Featured Work
 
-### 🎛️ [Steam Deck: Phone-as-a-Control-Deck for PC](https://github.com/vinit-oza/Steam-Deck) · 🚀 Shipped
-> 0-to-1 product, built end to end with AI-assisted development
+> Built from scratch, 0 to 1: the problem, the PRD and a released app. More on my [portfolio](https://vinit-oza.github.io/Portfolio/#work).
 
-- 📱 A mobile app that turns your phone into a control deck for your PC, in the style of an Elgato Stream Deck
-- ⚡ One-tap **shortcuts** to open files and apps on the PC
-- 🔄 **Data transfer** between phone and PC
-- 📋 **Shared clipboard** across phone and PC
-- 🧭 Took it from idea to shipped product: problem definition, feature scoping, AI-assisted build and release
+### 🎛️ [DeskDeck](https://github.com/vinit-oza/Stream-Deck) · Android + Windows · v1.9 released
+> Kotlin · Jetpack Compose · C# / .NET
+
+- Turns a spare Android phone into a **desk clock and a control deck** for a Windows PC
+- Tiles send keyboard shortcuts, app launches and media keys to the PC; six clock styles; live media controls and PC stats
+- Privacy-first requirements: no account, no cloud, pairing with a one-time code over P-256 key exchange and AES-256-GCM
+- **v1.9 released with 59 passing tests**
+
+### 🎨 [AI Creatives](https://github.com/vinit-oza/AI-Ad-Creatives) · Windows · [v1.0.0 released](https://github.com/vinit-oza/AI-Ad-Creatives/releases/tag/v1.0.0)
+> WinUI 3 · .NET 8 · Vision LLMs via OpenRouter
+
+- An **AI ad creative tester** that scores 2 to 4 creatives before launch, for small D2C brands and solo marketers
+- Wrote the PRD, then built and released the 0-to-1 Windows app
+- Local rule checks (aspect, resolution, brightness, contrast) plus one multimodal LLM call that scores each creative on a 10-point checklist with reasons
+- Every score is labelled an AI estimate; users log real CTR to see how often the AI agreed; PDF one-pager export
+
+### 💬 [Echo](https://github.com/vinit-oza/daily-whisper-widgets) · Android
+> Kotlin · no account, no tracking
+
+- **Quote widgets and reminders** for the Android home screen, with topic, font, size and background options
+- 61 built-in motivation quotes plus your own; an optional AI tab that suggests quotes with your own OpenRouter key, stored encrypted
+- Reminders as a full alarm, a pop-up or a gentle notification, with repeats, snooze, streaks and JSON backup
+- Built; device testing on more phones is next
 
 ### 🛒 [Project Horizon: ShopSphere E-Commerce Platform](https://github.com/vinit-oza/E-commerce-Product-PRD-BRD-)
 > Full product and BA documentation suite for a B2C multi-category marketplace
@@ -123,25 +152,21 @@
 - 🖥️ **8 interactive HTML wireframes**, risk register, RACI matrix and Jira sprint plan for a 12–15 FTE team
 - 🎯 Target KPIs: conversion **+20%**, cart abandonment **−15 pts**, fulfilment time **−25%**, 99.9% uptime SLA
 
-### 🧠 RAG-Powered Enterprise Knowledge Assistant
-> AI product and engineering
+---
 
-- Indexed **1,200+ project artifacts** for natural-language search across meeting notes, sprint reports and risk logs
-- Cut information retrieval time by **65%** and raised stakeholder self-service adoption by **40%**
+## 📚 AI Product Case Studies
 
-### 🏠 Airbnb Product Case Study
-> AI product strategy
+> Each one is my own, built from scratch: the problem, the research, the product decisions and the deck.
 
-- Identified friction points (trust, payment, photo quality) and mapped solutions **projected** to lift booking conversion 2–3x
-- Designed an AI roadmap (Smart Pricing, personalised search ranking, real-time fraud detection) sequenced as *human validation → scalable systems → AI optimisation*
-- Produced a prioritised backlog with acceptance criteria and technical specs (API endpoints, data-model changes)
-
-### 🍔 Uber Eats Product Strategy Case Study
-> Competitive analysis and AI feature design
-
-- Ran competitive analysis vs DoorDash with VoC synthesis
-- Proposed **Driver Fairness Shield** (AI earnings prediction for driver retention) and **Perfect Timing Engine** (predictive dispatch, **projected** ~38 → ~30 min delivery)
-- Documented a technical PRD covering database migrations, background jobs and REST API endpoints
+| Company | Case study | Focus |
+|---|---|---|
+| 🦉 **[Duolingo](https://github.com/vinit-oza/Duolingo-AI-Case-Study)** | Duolingo in the AI era | Growth, setbacks and what comes next, 2023 to 2026 |
+| 🎨 **[Canva](https://github.com/vinit-oza/Canva-AI-Case-Study)** | Canva's AI bet | How a template tool used AI to move upmarket, and what it cost in 2026 |
+| 🔎 **[Perplexity](https://github.com/vinit-oza/Perplexity-AI-Case-Study)** | From answer engine to agent business | Its turning points and setbacks on the way to an agent business |
+| 🏠 **[Airbnb](https://github.com/vinit-oza/AirBNB_Casestudy)** | Airbnb's slow AI bet | Why Airbnb fixed customer service before building a travel agent |
+| 🎧 **[Spotify](https://github.com/vinit-oza/Spotify-Case-Study)** | Handing listeners the algorithm | Letting people steer their own recommendations, while keeping AI-made music in check |
+| 💳 **[Klarna](https://github.com/vinit-oza/Klarna-AI-Case-Study)** | Klarna and the limits of the AI call centre | Stakes-based routing and a 4-week A/B pilot |
+| 📘 **[PhysicsWallah](https://github.com/vinit-oza/PhysicsWallah-AI-Case-Study)** | The cheap tutor problem | How a low-cost Indian exam-prep company used AI, 2023 to 2026 |
 
 ---
 
@@ -151,25 +176,39 @@
 |---|---|---|
 | 🏅 AI Product Manager | Microsoft | 2026 |
 | 🏅 Agile Project Management | Google | 2025 |
-| 🏅 Databases & SQL for Data Science with Python | IBM | 2025 |
-| 🏅 Generative AI for Data Analytics | IBM | 2025 |
-| 🏅 Data Analytics Professional Certificate | IBM | 2025 |
-
-**Also:** Extract, Transform and Load Data in Power BI · Data Analysis and Visualization Foundations · Anthropic Academy courses
+| 🏅 Generative AI for Data Analysts | IBM | 2025 |
+| 🏅 Generative AI: Prompt Engineering Basics | IBM | 2025 |
+| 🏅 Databases and SQL for Data Science with Python | IBM | 2025 |
+| 🏅 Data Analysis and Visualization Foundations | IBM | 2025 |
 
 ---
 
 ## 🗓️ What I'm Working On
 
-| 🔭 Building | AI annotation and LLM delivery at **Vipro Annotation** |
+| 🎨 Shipped | **[AI Creatives](https://github.com/vinit-oza/AI-Ad-Creatives)** v1.0.0 and **[DeskDeck](https://github.com/vinit-oza/Stream-Deck)** v1.9 |
 |---|---|
-| 🎛️ Shipped | **[Steam Deck](https://github.com/vinit-oza/Steam-Deck)**, a phone app that controls your PC with shortcuts, file transfer and a shared clipboard |
-| 📦 Adding | New AI PM projects and case studies to this GitHub |
+| 💬 Testing | **[Echo](https://github.com/vinit-oza/daily-whisper-widgets)** on more Android phones |
+| 📚 Writing | AI product case studies, each with a deck |
 | 🌱 Learning | Product analytics, LLM evaluation and AI agent design |
-| 👯 Open to | **Associate AI PM · AI PM · Product Manager** roles |
-| 💬 Ask me about | PRDs and user stories, RAG and LLM products, training data quality, Agile delivery |
+| 👯 Open to | **Associate AI PM · APM · Project Manager · Project Coordinator · Business Analyst** roles |
+| 💬 Ask me about | PRDs and user stories, 0-to-1 AI products, training data quality, Agile delivery |
 
 ---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vinit-oza&show_icons=true&hide_border=true&theme=github_dark&count_private=true&rank_icon=github">
+  <img height="165" alt="Vinit's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=vinit-oza&show_icons=true&hide_border=true&theme=default&count_private=true&rank_icon=github">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=vinit-oza&hide_border=true&theme=github-dark-blue">
+  <img height="165" alt="Vinit's GitHub contribution streak" src="https://streak-stats.demolab.com?user=vinit-oza&hide_border=true&theme=default">
+</picture>
+
+</div>
 
 ## 🐍 Contribution Activity
 
@@ -186,10 +225,14 @@
 
 <div align="center">
 
-### 💬 Open to Associate AI Product Manager opportunities
+### 💬 Open to AI PM, project manager, project coordinator and business analyst roles
 
 **Let's build useful AI products together!**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF5722?style=flat-square&logo=googlechrome&logoColor=white)](https://vinit-oza.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinitkumar-prajapati/)
 [![Profile Views](https://komarev.com/ghpvc/?username=vinit-oza&color=blueviolet&style=flat-square)](https://github.com/vinit-oza)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt=""/>
 
 </div>
