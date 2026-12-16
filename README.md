@@ -200,8 +200,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vinit-oza&show_icons=true&hide_border=true&theme=github_dark&count_private=true&rank_icon=github">
-  <img height="165" alt="Vinit's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=vinit-oza&show_icons=true&hide_border=true&theme=default&count_private=true&rank_icon=github">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vinit-oza&show_icons=true&hide_border=true&theme=github_dark&count_private=true&rank_icon=github&hide=prs,issues,contribs">
+  <img height="165" alt="Vinit's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=vinit-oza&show_icons=true&hide_border=true&theme=default&count_private=true&rank_icon=github&hide=prs,issues,contribs">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=vinit-oza&hide_border=true&theme=github-dark-blue">
